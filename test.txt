@@ -1,0 +1,5 @@
+An attention mechanism lets a model weigh the importance of different positions in a sequence when computing a representation for a target token.
+
+It uses learned query, key, and value vectors. The query encodes what the current position seeks, keys encode what each position offers, and values carry the information to be aggregated.
+
+Attention scores are computed from query-key dot products, scaled, and normalized with softmax to produce a weighted sum of values.
